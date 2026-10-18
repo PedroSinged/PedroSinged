@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou o Pedro 👋
 
-<!--
-**PedroSinged/PedroSinged** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico de TI migrando para cibersegurança, com foco em pentest e segurança
+ofensiva. Tecnólogo em Cibersegurança (concluído em dez/2024), atualmente
+como suporte técnico N1/N2 na F5 Soluções em TI (~50 clientes corporativos)
+e me preparando para a certificação ISC2 CC.
 
-Here are some ideas to get you started:
+## 🔭 Em que estou trabalhando
+- Ferramentas de segurança ofensiva em Python/Go (quebra de hash, sniffer de rede)
+- Hardware de pentest com ESP32 (singed-zero, inspirado no Flipper Zero)
+- Pentest autorizado em ambientes de cliente
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Stack
+Python · Go · PowerShell · MicroPython · Linux · Active Directory
+
+## 📌 Projetos em destaque
+- **network-sniffer** — sniffer de pacotes em Go, com CI/CD, Docker e testes (73–96% de cobertura)
+- **password-cracker** — quebra de hashes multi-thread (dicionário + força bruta)
+- **singed-zero** — dispositivo de segurança ofensiva com ESP32
+- **SuperDebloat_Win10-11_Completo** — script de otimização usado de verdade no meu trabalho de suporte
+
+## 📫 Contato
+[LinkedIn](https://www.linkedin.com/in/pedro-trindade-118282244/)
