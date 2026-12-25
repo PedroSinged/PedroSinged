@@ -2,13 +2,13 @@
 
 Técnico de TI migrando para cibersegurança, com foco em pentest e segurança
 ofensiva. Tecnólogo em Cibersegurança (concluído em dez/2024), atualmente
-como suporte técnico N1/N2 na F5 Soluções em TI (~50 clientes corporativos)
-e me preparando para a certificação ISC2 CC.
+como suporte técnico N1/N2 na F5 Soluções em TI (~50 clientes corporativos).
 
 ## 🔭 Em que estou trabalhando
 - Ferramentas de segurança ofensiva em Python/Go (quebra de hash, sniffer de rede)
 - Hardware de pentest com ESP32 (singed-zero, inspirado no Flipper Zero)
-- Pentest autorizado em ambientes de cliente
+- Resposta a incidentes e hardening de servidores Windows
+- Estudos em pentest e segurança ofensiva
 
 ## 🧰 Stack
 Python · Go · PowerShell · MicroPython · Linux · Active Directory
